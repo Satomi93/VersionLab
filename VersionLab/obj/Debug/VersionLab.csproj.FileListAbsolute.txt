@@ -1,0 +1,10 @@
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\bin\Debug\VersionLab.exe.config
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\bin\Debug\VersionLab.exe
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\bin\Debug\VersionLab.pdb
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.csproj.AssemblyReference.cache
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.Form1.resources
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.Properties.Resources.resources
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.csproj.GenerateResource.cache
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.csproj.CoreCompileInputs.cache
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.exe
+C:\Users\Satomi Ai\source\repos\UFG\VersionLab\VersionLab\obj\Debug\VersionLab.pdb
